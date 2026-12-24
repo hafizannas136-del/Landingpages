@@ -16,7 +16,7 @@ const templates = [
     color: "#193d35",
     ready: true,
   },
-  
+  {
     id: 2,
     title: "Real Estate",
     category: "Business",
